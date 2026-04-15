@@ -1,1 +1,1 @@
-"<?php // MySQLi ?>" 
+"<?php // PDO ?>" 
